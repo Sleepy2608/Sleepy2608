@@ -16,6 +16,7 @@
 - 🎯 Goals: Become a Software Engineer.
 - ❤️ Interested in: Software engineering , Game dev, Competitive programming and Algorithms.
 - 🔥 I enhance my coding skills by solving coding problems on LeetCode.
+- 🌐 Portfolio: [nguyenlehuytamportfolio.vercel.app](https://nguyenlehuytamportfolio.vercel.app/)
 
 ---
 
@@ -87,6 +88,17 @@
       height="35"
       alt="LinkedIn"
       title="LinkedIn"
+    />
+  </a>
+  &nbsp;&nbsp;
+
+  <a href="https://nguyenlehuytamportfolio.vercel.app/" target="_blank">
+    <img
+      src="https://raw.githubusercontent.com/Sleepy2608/Portfolio/main/assets/favicon.svg"
+      width="35"
+      height="35"
+      alt="Portfolio"
+      title="Portfolio"
     />
   </a>
   &nbsp;&nbsp;
