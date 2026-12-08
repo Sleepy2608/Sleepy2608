@@ -16,7 +16,7 @@
 - 🎯 Goals: Become a Software Engineer.
 - ❤️ Interested in: Software engineering , Game dev, Competitive programming and Algorithms.
 - 🔥 I enhance my coding skills by solving coding problems on LeetCode.
-- 👩🏻‍💻 Portfolio: [Nguyen Le Huy Tam's Portfolio](https://nguyenlehuytamportfolio.vercel.app/)
+- 👩🏻‍💻 Portfolio: [Nguyen Le Huy Tam's Portfolio](https://huytam.fabcom.io.vn/)
 
 ---
 
@@ -92,7 +92,7 @@
   </a>
   &nbsp;&nbsp;
 
-  <a href="https://nguyenlehuytamportfolio.vercel.app/" target="_blank">
+  <a href="https://huytam.fabcom.io.vn/" target="_blank">
     <img
       src="https://raw.githubusercontent.com/Sleepy2608/Portfolio/main/assets/favicon.svg"
       width="35"

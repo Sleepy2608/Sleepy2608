@@ -5,10 +5,10 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[
-    top=1.1cm,
-    bottom=1.15cm,
-    left=1.4cm,
-    right=1.4cm
+    top=1.05cm,
+    bottom=1.1cm,
+    left=1.35cm,
+    right=1.35cm
 ]{geometry}
 
 \usepackage{enumitem}
@@ -37,11 +37,11 @@
 {\normalsize\bfseries\color{primary}}
 {}{0em}{}[\titlerule]
 
-\titlespacing{\section}{0pt}{7pt}{3.5pt}
+\titlespacing{\section}{0pt}{6pt}{3pt}
 
 % ---------- LIST ----------
 \setlist[itemize]{
-    leftmargin=1.25em,
+    leftmargin=1.2em,
     itemsep=1pt,
     topsep=1.5pt,
     parsep=0pt,
@@ -50,10 +50,10 @@
 
 % ---------- PROJECT ----------
 \newcommand{\project}[2]{
-    \vspace{4pt}
+    \vspace{3.5pt}
     \textbf{#1}
     \hfill
-    {\small\textit{#2}}
+    {\small\textit{#2}}\\
 }
 
 \begin{document}
@@ -64,14 +64,14 @@
     {\Large\bfseries\color{primary}
     NGUYEN LE HUY TAM}\\[3pt]
 
-    \textbf{Software Engineer Intern \textbar{} Game Developer Intern}\\[3pt]
+    \textbf{Software Engineer Intern \textbar{} Game Developer Intern (JavaScript \& Python)}\\[3pt]
 
     Ho Chi Minh City, Vietnam
     \textbar{} 0764439931
     \textbar{}
     \href{mailto:huytamnguyenle2608@gmail.com}{huytamnguyenle2608@gmail.com}\\[2pt]
 
-    \href{https://nguyenlehuytamportfolio.vercel.app/}{Portfolio}
+    \href{https://huytam.fabcom.io.vn/}{Portfolio}
     \textbar{}
     \href{https://github.com/Sleepy2608}{GitHub: Sleepy2608}
     \textbar{}
@@ -86,78 +86,78 @@
 
 \section{PROFESSIONAL SUMMARY}
 
-Third-year Information Technology student focusing on Software Engineering, with core proficiency in \textbf{C++} and \textbf{JavaScript}, and hands-on experience across \textbf{Java}, \textbf{TypeScript}, \textbf{Kotlin}, and \textbf{Python}. Passionate about App/Web Development, Game Development, and Competitive Programming. Experienced in building full-stack web platforms, AI/RAG tools, Android applications, networked desktop systems, and strategy games. Seeking a part-time Software Engineer or Game Developer Internship to contribute to real-world products and grow in a professional engineering team.
+Third-year Information Technology student aiming for a part-time \textbf{Software Engineer / Game Developer Internship} focused on \textbf{JavaScript} and \textbf{Python}. Passionate about building full-stack web applications, AI-powered tools, and interactive multiplayer games. Seeking an engineering team environment where I can apply my core stack, write clean and well-tested code, optimize application performance, and learn real-world production workflows.
 
 % ================= SKILLS =================
 
 \section{TECHNICAL SKILLS}
 
-\textbf{Core Languages:} C++, JavaScript \quad \textbar{} \quad \textbf{Additional Languages:} Java, TypeScript, Kotlin, Python, PHP
+\textbf{Core Stack:} JavaScript (ES6+, Next.js, HTML5, CSS3), Python (FastAPI, PyMuPDF, Tesseract OCR), Java (Spring Boot, JavaFX), Kotlin (Android SDK), REST API, WebSocket
 
-\textbf{Web, App \& AI:} Spring Boot, Next.js, Node.js, FastAPI, Android SDK, JavaFX, HTML5, CSS3, REST API, RAG, PyMuPDF, Tesseract OCR
+\textbf{Databases:} PostgreSQL, MySQL, SQLite
 
-\textbf{Game Development:} Raylib, Unity
+\textbf{Tools \& Engineering Practices:} Git, GitHub, Docker, Maven, Jira, Unit \& Black-box Testing (pytest)
 
-\textbf{Databases \& Data:} MySQL, PostgreSQL, SQLite, Pandas
+% ================= CERTIFICATIONS & LANGUAGES =================
 
-\textbf{Tools \& Platforms:} Git, GitHub, VS Code, DBeaver, Docker, Maven, Jira, IntelliJ IDEA, Android Studio
+\section{CERTIFICATIONS \& LANGUAGES}
 
-\textbf{Core Concepts:} Object-Oriented Programming (OOP), Data Structures \& Algorithms, Client-Server Architecture, Unit \& Black-box Testing
+\textbf{Vietnamese:} Native
+
+\textbf{English:} IELTS Academic -- \textbf{Overall 6.0 (B2)} \textit{(Listening: 6.0 \textbar{} Reading: 7.0 \textbar{} Writing: 6.5 \textbar{} Speaking: 5.0)}
+
+\textbf{Japanese:} JLPT N5 (Studying)
 
 % ================= PROJECTS =================
 
 \section{PROJECTS}
 
-% ---------- PLATFORM HBDT ----------
-\project{1. Platform HBDT -- Household Business Digital Transformation}{\href{https://github.com/Sleepy2608/Platform-to-support-digital-transformation-for-household-businesses}{GitHub} \textbar{} Spring Boot 3.3, Next.js, FastAPI}
-
-\begin{itemize}
-    \item Built a full-stack digital transformation platform tailored for household businesses, featuring a Point-of-Sale (POS) workflow and real-time order processing.
-    \item Implemented inventory management and automated accounting tools aligned with Vietnamese Circular 88/2021/TT-BTC standards.
-    \item Integrated an AI assistant microservice powered by FastAPI to support business analytics and operational queries.
-    \item Connected VietQR payment gateway integration for cashless checkout and automated transaction tracking.
-    \item Developed RESTful backend services using Spring Boot 3.3 paired with responsive frontend interfaces in Next.js.
-\end{itemize}
-
 % ---------- PDF LINGUA ----------
-\project{2. PDF Lingua -- AI Document Translation \& Assistant}{\href{https://github.com/Sleepy2608/PDF-Lingua}{GitHub} \textbar{} Python, FastAPI, PyMuPDF, Tesseract OCR, RAG}
+\project{1. PDF Lingua -- Smart PDF Extraction \& AI Translation Web}{\href{https://github.com/Sleepy2608/PDF-Lingua}{GitHub} \textbar{} 2.5 months \textbar{} Team of 2 (Leader)}
+{\small\textit{Stack: Python, FastAPI, JavaScript, HTML5/CSS3, Tesseract OCR, SQLite (WAL)}}
 
 \begin{itemize}
-    \item Developed a document processing pipeline for PDF text extraction and optical character recognition using PyMuPDF and Tesseract OCR.
-    \item Implemented multilingual translation workflows supporting Vietnamese and other languages for both digital and scanned PDFs.
-    \item Built AI-powered text summarization to condense lengthy technical and academic documents into concise key points.
-    \item Engineered a Retrieval-Augmented Generation (RAG) chatbot assistant on FastAPI for context-aware document Q\&A.
+    \item \textbf{Purpose:} Built to help students and researchers overcome language barriers and broken layouts when reading scanned or multi-column international PDFs.
+    \item \textbf{Core Features:} Developed a hybrid PDF/OCR extraction engine with natural reading-order reconstruction and smart-chunked multilingual translation (including Vietnamese) inside a dual-pane workspace.
+    \item \textbf{AI, Payments \& Security:} Integrated an AI document assistant, tiered accounts (Free/Pro/Ultra) with VietQR Napas247 upgrades, bcrypt/JWT authentication, and SQLite persistence.
 \end{itemize}
 
 % ---------- GARDEN EMPIRE ----------
-\project{3. Garden Empire Game -- Turn-based Strategy Game}{\href{https://github.com/Sleepy2608/GardenEmpireGame}{GitHub} \textbar{} JavaScript, HTML5, CSS3, OOP}
+\project{2. Garden Empire Game -- Real-time Multiplayer Strategy Game}{\href{https://github.com/Sleepy2608/GardenEmpireGame}{GitHub} \textbar{} 3 months (Ongoing) \textbar{} Solo}
+{\small\textit{Stack: JavaScript, HTML5/CSS3, Java (Spring Boot), WebSocket, PostgreSQL, Docker}}
 
 \begin{itemize}
-    \item Developed a web-based turn-based strategy game inspired by the resource-management and engine-building board game \textit{Splendor}.
-    \item Architected core game loops, turn progression, and state management using modular Object-Oriented Programming (OOP) principles.
-    \item Implemented resource and token transaction rules, card-purchasing validation, and engine-building bonus mechanics.
-    \item Built interactive browser UI logic with dynamic victory point calculation and real-time board state rendering.
+    \item \textbf{Purpose:} Created an online strategy board game inspired by \textit{Splendor} so players can enjoy competitive engine-building matches directly in the browser with zero setup.
+    \item \textbf{Core Features:} Engineered a 3D tabletop arena with 90 botanical cards, 6-token resource mechanics, turn-based state management, in-game chat, live action logs, and anti-freeze turn handling.
+    \item \textbf{Multiplayer \& Performance:} Implemented low-latency room synchronization over native WebSockets with PostgreSQL storage, fast in-memory server startup, and Docker deployment.
 \end{itemize}
 
-% ---------- TASK MANAGEMENT APP ----------
-\project{4. Task Management App}{\href{https://github.com/ThaiDevv/Task-Management-App}{GitHub} \textbar{} Kotlin, Android SDK, SQLite}
+% ---------- PLATFORM HBDT ----------
+\project{3. Platform HBDT -- Household Business Digital Transformation}{\href{https://github.com/Sleepy2608/Platform-to-support-digital-transformation-for-household-businesses}{GitHub} \textbar{} 5 months (Ongoing) \textbar{} Team of 6}
+{\small\textit{Stack: Next.js, Python (FastAPI), Java (Spring Boot 3.3), PostgreSQL}}
 
 \begin{itemize}
-    \item Developed responsive Android UI components and task management workflows using Kotlin and Android SDK.
-    \item Implemented the Streak \& Rewards gamification feature to encourage consistent daily task completion.
-    \item Structured local data persistence with SQLite and state handling to support reliable offline task tracking.
-    \item Executed unit and integration testing across 23 test suites and 208 test cases, achieving 0 failed tests.
-    \item Validated end-to-end application behavior and edge cases through 50 structured black-box test scenarios.
+    \item \textbf{Purpose:} Designed to help small Vietnamese household businesses replace manual bookkeeping with an integrated digital operations platform.
+    \item \textbf{Core Features:} Built a full-stack POS checkout system, real-time inventory management, VietQR cashless payment integration, and automated accounting compliant with Circular 88/2021/TT-BTC.
+    \item \textbf{Architecture:} Connected a FastAPI AI assistant microservice for business analytics with Spring Boot REST APIs, a Next.js frontend, and PostgreSQL.
 \end{itemize}
 
 % ---------- SINCHAT ----------
-\project{5. SinChat -- Real-time Messaging Desktop Application}{\href{https://github.com/ThaiDevv/sinchat-network-programming}{GitHub} \textbar{} Java, JavaFX, TCP Socket, Maven}
+\project{4. SinChat -- Real-time Desktop Messaging Application}{\href{https://github.com/ThaiDevv/sinchat-network-programming}{GitHub} \textbar{} 2.5 months \textbar{} Team of 5}
+{\small\textit{Stack: Java 25, JavaFX, TCP Socket (JSON), MySQL, Maven}}
 
 \begin{itemize}
-    \item Architected a desktop messaging application using a Client-Server model and multi-threaded Java TCP Socket communication.
-    \item Implemented real-time message routing and concurrent client connection handling on the server side.
-    \item Built conversation management features and custom JavaFX UI components with live unread message badges.
-    \item Engineered a non-blocking desktop toast notification system supporting up to 3 concurrent alerts.
+    \item \textbf{Purpose:} Developed for a Network Programming course to practice stateful client--server messaging over raw TCP Sockets without HTTP or WebSocket frameworks.
+    \item \textbf{Core Features \& Contribution:} Built dark-themed JavaFX screens (\textit{LoginView, ChatView, Main}), avatar management, unread message badges, and up to 3 concurrent toast notifications connected to a MySQL-backed Virtual Threads server.
+\end{itemize}
+
+% ---------- TASK MANAGEMENT APP ----------
+\project{5. Task Management App -- Offline-first Android Productivity App}{\href{https://github.com/ThaiDevv/Task-Management-App}{GitHub} \textbar{} 2.5 months \textbar{} Team of 4}
+{\small\textit{Stack: Kotlin, Android SDK, SQLite}}
+
+\begin{itemize}
+    \item \textbf{Purpose:} Built to help students maintain consistent daily habits through offline-capable task scheduling and gamification.
+    \item \textbf{Core Features \& QA:} Developed responsive Android UI components, SQLite local persistence, and the Streak \& Rewards system; verified stability across 23 test suites (208 unit tests, 0 failures) and 50 black-box test scenarios.
 \end{itemize}
 
 % ================= EDUCATION =================
@@ -166,20 +166,14 @@ Third-year Information Technology student focusing on Software Engineering, with
 
 \textbf{University of Transport Ho Chi Minh City (UTH)}
 \hfill \textit{2024 -- Present}\\
-Bachelor of Information Technology \hfill \textit{Focus: Software Engineering}
+Bachelor of Information Technology \hfill \textit{Focus: Software Engineering \& Game Development}
 
 % ================= ADDITIONAL =================
 
 \section{ADDITIONAL INFORMATION}
 
-\textbf{Spoken Languages:} Vietnamese (Native), English (Fluent -- Technical Documentation \& Communication), Japanese (Currently Learning)
+\textbf{Problem Solving:} Active on \href{https://leetcode.com/u/SleepyTam/}{LeetCode} and \href{https://codeforces.com/profile/SleepyTam}{Codeforces}, practicing algorithms and data structures regularly.
 
-\textbf{Competitive Programming:} Active problem solver on \href{https://leetcode.com/u/SleepyTam/}{LeetCode (SleepyTam)} and \href{https://codeforces.com/profile/SleepyTam}{Codeforces (SleepyTam)}; regular practice in C++ covering data structures, graph algorithms, dynamic programming, and time/space optimization.
-
-\textbf{Core Interests:} Software Engineering, Full-Stack Web \& Mobile Development, Game Development (Raylib, Unity), Competitive Programming, and Algorithms.
-
-\textbf{Collaboration \& Workflow:} Experienced in Git/GitHub version control, Jira task tracking, team-based academic software delivery, and structured QA testing.
-
-\textbf{Availability:} Part-time Internship (Ho Chi Minh City / Hybrid / Remote; flexible schedule around university coursework).
+\textbf{Availability:} Part-time Internship (Ho Chi Minh City / Hybrid / Remote; flexible around university schedule).
 
 \end{document}
